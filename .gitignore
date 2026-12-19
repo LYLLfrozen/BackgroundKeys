@@ -1,0 +1,11 @@
+/build/
+/out/
+/cmake-build-*/
+/.vs/
+*.exe
+*.obj
+*.o
+*.tmp
+*.pdb
+*.user
+/smoke-result.txt
